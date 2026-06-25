@@ -1,45 +1,95 @@
-# Web Development Basics
+# 🌐 WebDev Hub
 
-This project was created as part of the ApexPlanet Web Development Internship - Week 1 Task 1.
+A modern and responsive Web Development Learning Portal built using **HTML, CSS, and JavaScript**. This project is designed to help beginners learn the fundamentals of web development through curated learning resources and an attractive user interface.
 
-## Objective
+## 📌 Project Overview
 
-To learn and apply the fundamentals of HTML, CSS, and JavaScript by building a simple and responsive webpage.
+WebDev Hub is a beginner-friendly platform that provides quick access to learning resources for various web development technologies. Users can explore technologies, access tutorials, and learn through trusted educational resources.
 
-## Features
+## 🚀 Features
 
 * Responsive and modern user interface
-* Gradient background with glassmorphism effect
-* Interactive cards for HTML, CSS, and JavaScript
-* Smooth animations and hover effects
-* External link to MDN Web Docs
-* JavaScript button with alert message
+* Sticky navigation bar
+* Interactive Hero Section
+* HTML, CSS, and JavaScript learning cards
+* Advanced Web Development Tools section
+* Direct links to W3Schools tutorials
+* Separate Contact Page
+* Custom form validation
+* Professional footer section
 * Mobile-friendly design
+* Browser favicon support
 
-## Technologies Used
+## 🛠️ Technologies Used
 
 * HTML5
 * CSS3
 * JavaScript
 
-## Project Structure
+## 📚 Learning Resources Included
 
-Task1_WebDevelopment/
-│── index.html
-│── style.css
-│── script.js
-│── webdev.png
-│── README.md
+### Core Technologies
 
-## How to Run
+* HTML
+* CSS
+* JavaScript
+
+### Advanced Tools
+
+* Bootstrap
+* Git
+* GitHub
+* React
+* Node.js
+* SQL
+* Python
+* TypeScript
+
+## 📂 Project Structure
+
+WebDev-Hub/
+│
+├── index.html
+├── contact.html
+├── style.css
+├── script.js
+├── logo.png
+└── README.md
+
+## ▶️ How to Run
 
 1. Download or clone the repository.
-2. Open the project folder.
-3. Double-click `index.html` or open it using Live Server in VS Code.
-4. Explore the webpage and click the button to see the JavaScript interaction.
+2. Open the project folder in VS Code.
+3. Open `index.html` using Live Server.
+4. Explore the learning portal.
 
-## Author
+## 🌍 Live Demo
 
-Name: Bhoomika D
-Internship: ApexPlanet Web Development Internship
+https://bhoomikadeveraj7.github.io/webdev-hub/
 
+## 🎯 Learning Outcomes
+
+This project demonstrates:
+
+* HTML page structure
+* CSS styling and responsive design
+* JavaScript interactivity
+* Navigation between pages
+* External resource integration
+* Basic web project organization
+
+## 📱 Responsive Design
+
+The website is fully responsive and optimized for:
+
+* Desktop
+* Tablet
+* Mobile Devices
+
+## 👩‍💻 Author
+
+**Bhoomika Deveraj**
+
+## 📄 License
+
+This project is created for educational and internship learning purposes.
